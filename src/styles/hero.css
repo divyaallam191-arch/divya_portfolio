@@ -1,0 +1,101 @@
+
+.hero {
+  min-height: calc(100vh - 90px);
+  padding: 35px 7% 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Top metadata */
+
+.hero-top,
+.hero-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text-secondary);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+/* Main content */
+
+.hero-content {
+  margin: 65px 0;
+}
+
+.hero-label {
+  color: var(--text-secondary);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+/* Main typography */
+
+.hero h1 {
+  font-size: clamp(90px, 16vw, 220px);
+  line-height: 0.78;
+  letter-spacing: -0.09em;
+  font-weight: 500;
+}
+
+.hero h1 span {
+  color: var(--text-secondary);
+}
+
+/* Bottom content */
+
+.hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 55px;
+}
+
+.hero-description {
+  max-width: 310px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.hero-link {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--text-primary);
+  transition: opacity 0.3s ease;
+}
+
+.hero-link:hover {
+  opacity: 0.5;
+}
+
+.hero-link span {
+  margin-left: 12px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: calc(100vh - 90px);
+  }
+
+  .hero h1 {
+    font-size: clamp(85px, 19vw, 140px);
+  }
+
+  .hero-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .hero-footer {
+    font-size: 8px;
+    gap: 15px;
+  }
+}

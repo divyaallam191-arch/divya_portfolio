@@ -1,0 +1,114 @@
+
+.contact {
+  padding: 120px 7% 25px;
+  border-top: 1px solid var(--border);
+}
+
+.contact-header,
+.contact-footer {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-secondary);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.contact-content {
+  padding: 130px 0;
+}
+
+.contact-label {
+  color: var(--text-secondary);
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.contact-content h2 {
+  font-size: clamp(75px, 12vw, 155px);
+  line-height: 0.85;
+  font-weight: 500;
+  letter-spacing: -0.09em;
+}
+
+.contact-content h2 span {
+  color: var(--text-secondary);
+}
+
+.contact-email {
+  display: inline-block;
+  margin-top: 55px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 15px;
+  transition: opacity 0.3s ease;
+}
+
+.contact-email:hover {
+  opacity: 0.5;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 35px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.contact-links div {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-links div span,
+.back-to-top {
+  color: var(--text-secondary);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.contact-links div a {
+  font-size: 13px;
+  transition: opacity 0.3s ease;
+}
+
+.contact-links div a:hover,
+.back-to-top:hover {
+  opacity: 0.5;
+}
+
+.contact-footer {
+  padding-top: 25px;
+  font-size: 9px;
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 80px 7% 25px;
+  }
+
+  .contact-content {
+    padding: 90px 0;
+  }
+
+  .contact-email {
+    font-size: 12px;
+  }
+
+  .contact-footer {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .contact-header {
+    gap: 20px;
+  }
+
+  .contact-header span,
+  .contact-footer span {
+    font-size: 8px;
+  }
+}
